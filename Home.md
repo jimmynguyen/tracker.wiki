@@ -2,6 +2,6 @@ Welcome to the tracker wiki!
 
 ## Table of Contents
 [Architecture](https://github.com/jimmynguyen/tracker/wiki/Architecture)  
-[Architecture](https://github.com/jimmynguyen/tracker/wiki/Database-Structure)  
+[Database Structure](https://github.com/jimmynguyen/tracker/wiki/Database-Structure)  
 [User Flow Diagram](https://github.com/jimmynguyen/tracker/wiki/User-Flow-Diagrams)  
 [User Stories](https://github.com/jimmynguyen/tracker/wiki/User-Stories)  
