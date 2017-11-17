@@ -67,7 +67,7 @@ For every entry for a `category`, a node will be created at the under the node u
 |   +-- data_type  
 |   |   +-- 0
 |   |   |   +-- user_id : 0  
-|   |   |   +-- name : movie_genres  
+|   |   |   +-- name : movie_genre  
 |   |   |   +-- value  
 |   |   |   |   +-- action  
 |   |   |   |   +-- horror  
