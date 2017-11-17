@@ -92,7 +92,7 @@ For every entry for a `category`, a node will be created at the under the node u
 |   |   |   +-- data_type : string  
 |   |   |   +-- name : data_type  
 |   |   +-- 1  
-|   |   |   +-- data_type : datetime  
+|   |   |   +-- data_type : string  
 |   |   |   +-- name : name  
 |   |   +-- 2  
 |   |   |   +-- data_type : number  
