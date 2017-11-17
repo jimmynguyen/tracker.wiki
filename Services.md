@@ -1,9 +1,9 @@
 | Service | Description |
 | ------- | ----------- |
 | [AuthenticationService](https://github.com/jimmynguyen/tracker/wiki/Services/#authentication-service) | Logs the user in or out of the application  |
-| [DatabaseService](https://github.com/jimmynguyen/tracker/wiki/Services/#database-service)       | Makes all requests to the Firebase database |
+| [DatabaseService](https://github.com/jimmynguyen/tracker/wiki/Services/#database-service)             | Makes all requests to the Firebase database |
 | DialogService         | Shows or hides a dialog                     |
-| NavigationService     | Redirects users                             |
+| [NavigationService](https://github.com/jimmynguyen/tracker/wiki/Services/#navigation-service)         | Redirects users                             |
 
 # Authentication Service
 
@@ -127,7 +127,7 @@ None
 # Navigation Service
 
 ## `goToCategory()`
-The `goToCategory()` function redirects the user to the category view.
+The `goToCategory()` function redirects the user to `/category/:categoryId`.
 
 ### Syntax
 ```javascript
@@ -135,8 +135,57 @@ goToCategory(categoryId)
 ```
 
 #### Parameters
-categoryId
+`categoryId`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+A number representing the id of the category to view.
 
 #### Return value
-A boolean representing whether or not the user is logged in.
+None
 
+## `goToEntry()`
+The `goToEntry()` function redirects the user to `/category/:categoryId/entry/:entryId`.
+
+### Syntax
+```javascript
+goToEntry(categoryId, entryId)
+```
+
+#### Parameters
+`categoryId`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+A number representing the id of the category of the entry to view.
+
+`entryId`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+A number representing the id of the entry to view.
+
+#### Return value
+None
+
+## `goToHome()`
+The `goToHome()` function redirects the user to `/home`.
+
+### Syntax
+```javascript
+goToHome()
+```
+
+#### Parameters
+None
+
+#### Return value
+None
+
+## `goToLogin()`
+The `goToLogin()` function redirects the user to `/login`.
+
+### Syntax
+```javascript
+goToLogin()
+```
+
+#### Parameters
+None
+
+#### Return value
+None
