@@ -58,7 +58,7 @@ For every entry for a `category`, a node will be created at the under the node u
 |   +-- 0  
 |   |   +-- id : 0  
 |   |   +-- name : John Doe  
-|   |   +-- data_type  
+|   |   +-- data_type_id  
 |   |   |   +-- 0  
 |   |   |   +-- 1  
 |   |   +-- ...  
