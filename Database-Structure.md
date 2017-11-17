@@ -85,6 +85,7 @@ For every entry for a `category`, a node will be created at the under the node u
 |   +-- data_type  
 |   |   +-- array  
 |   |   +-- datetime  
+|   |   +-- field  
 |   |   +-- number  
 |   |   +-- string  
 |   +-- field  
