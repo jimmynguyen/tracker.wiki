@@ -8,7 +8,7 @@
 # Authentication Service
 
 ## `isLoggedIn()`
-The `isLoggedIn()` functio return whether or not the user is logged in. Whether or not the user is logged in is dependent on whether or not the browser cookies contain an object representing the user.
+The `isLoggedIn()` function return whether or not the user is logged in. Whether or not the user is logged in is dependent on whether or not the browser cookies contain an object representing the user.
 
 ### Syntax
 ```javascript
@@ -124,4 +124,19 @@ A number representing the id of the entry to save to the input field in the inpu
 #### Return value
 None
 
+# Navigation Service
+
+## `goToCategory()`
+The `goToCategory()` function redirects the user to the category view.
+
+### Syntax
+```javascript
+goToCategory(categoryId)
+```
+
+#### Parameters
+categoryId
+
+#### Return value
+A boolean representing whether or not the user is logged in.
 
