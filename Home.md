@@ -1,3 +1,5 @@
+**This wiki is outdated and will be updated soon!**
+
 Welcome to the tracker wiki!
 
 ## Table of Contents
